@@ -36,3 +36,8 @@ cd build
 CC=../toolchain/build/bin/x86_64-elf-gcc CXX=../toolchain/build/bin/x86_64-elf-g++ cmake ..
 make
 ```
+
+## Run
+```bash
+make run-iso # Run
+make debug-iso # Debug, attach to localhost:1234 by gdb
